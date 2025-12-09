@@ -1,0 +1,5 @@
+admin_email    = "oleksandr.sachovskyi.22@pnu.edu.ua"
+admin_password = "Sachovskyi2025!"
+location           = "Japan East"
+resource_group_name = "rg-monitornglab-11"
+local_timezone     = "FLE Standard Time"

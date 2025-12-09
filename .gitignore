@@ -1,0 +1,22 @@
+# Terraform directories
+.terraform/
+**/.terraform/
+
+# TF state
+*.tfstate
+*.tfstate.backup
+
+# Lock file
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*
+
+# Overrides
+override.tf
+*_override.tf
+
+# Sensitive keys
+*.pem
+*.key
